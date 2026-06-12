@@ -1,0 +1,6 @@
+guru:
+  jms:
+    username: JmsUser
+    password: jmspassword
+    url: tcp://localhost:61616
+---
